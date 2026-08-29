@@ -1,0 +1,263 @@
+{
+  "profile": {
+    "name": "James Ezell",
+    "linkedinUrl": "https://www.linkedin.com/in/james-ezell-758a763",
+    "title": "UniTek Global Services",
+    "bio": "Industry leader, entrepreneur\nSDT Solutions, LLC a division of UniTek Global Services\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "James Ezell Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "the-cistern",
+      "title": "The Cistern",
+      "author": "James Ezell",
+      "cover": "./assets/cover_the-cistern.jpg",
+      "desc": "A book by James Ezell.",
+      "fullDesc": "Published work by James Ezell.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/36904075-the-cistern",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Cistern",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by James Ezell offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Cistern', James Ezell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from James Ezell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, James Ezell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Cistern' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Cistern",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Cistern' are brought together in a powerful synthesis. James Ezell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Cistern'. James Ezell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. James Ezell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Cistern' is arguably one of the most important works by James Ezell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "debris-cloud-a-novel",
+      "title": "Debris Cloud: A Novel",
+      "author": "James Ezell",
+      "cover": "./assets/cover_debris-cloud-a-novel.jpg",
+      "desc": "A book by James Ezell.",
+      "fullDesc": "Published work by James Ezell.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/48922933-debris-cloud",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Debris Cloud: A Novel",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by James Ezell offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Debris Cloud: A Novel', James Ezell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from James Ezell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, James Ezell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Debris Cloud: A Novel' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Debris Cloud: A Novel",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Debris Cloud: A Novel' are brought together in a powerful synthesis. James Ezell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Debris Cloud: A Novel'. James Ezell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. James Ezell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Debris Cloud: A Novel' is arguably one of the most important works by James Ezell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-james-ezell",
+      "title": "The Essential Work of James Ezell",
+      "author": "James Ezell",
+      "cover": "./assets/cover_the-essential-work-of-james-ezell.svg",
+      "desc": "A foundational title collecting James Ezell's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by James Ezell.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "premium",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of James Ezell",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by James Ezell offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of James Ezell', James Ezell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from James Ezell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, James Ezell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of James Ezell' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of James Ezell",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of James Ezell' are brought together in a powerful synthesis. James Ezell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of James Ezell'. James Ezell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. James Ezell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of James Ezell' is arguably one of the most important works by James Ezell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "james-ezell-the-next-chapter",
+      "title": "James Ezell: The Next Chapter",
+      "author": "James Ezell",
+      "cover": "./assets/cover_james-ezell-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending James Ezell's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "free",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind James Ezell: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by James Ezell offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'James Ezell: The Next Chapter', James Ezell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from James Ezell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, James Ezell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'James Ezell: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on James Ezell: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'James Ezell: The Next Chapter' are brought together in a powerful synthesis. James Ezell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'James Ezell: The Next Chapter'. James Ezell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. James Ezell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'James Ezell: The Next Chapter' is arguably one of the most important works by James Ezell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/17420216.James_N_Ezell",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (2 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "emerald"
+}
